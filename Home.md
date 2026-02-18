@@ -18,3 +18,10 @@ Your text goes here.
 
 ### Permalink
 "A permalink or permanent link is the address (URL) of a web page." so basically, if you want your site to be at `yoursite.com/page` then your permalink shold be `page.html`
+
+## Layout
+Layouts are templates that wrap around your content. They allow you to have the source code for your template in one place so you don’t have to repeat things like your navigation and footer on every page.
+
+Layouts live in the `_layouts` directory. The convention is to have a base template called `default.html` and have other layouts [inherit](https://jekyllrb.com/docs/layouts/#inheritance) from this as needed.
+
+[_Source: Jekyll_](https://jekyllrb.com/docs/layouts/)
