@@ -22,6 +22,6 @@ Your text goes here.
 ## Layout
 Layouts are templates that wrap around your content. They allow you to have the source code for your template in one place so you don’t have to repeat things like your navigation and footer on every page.
 
-Layouts live in the `_layouts` directory. The convention is to have a base template called `default.html` and have other layouts [inherit](https://jekyllrb.com/docs/layouts/#inheritance) from this as needed.
-
 [_Source: Jekyll_](https://jekyllrb.com/docs/layouts/)
+
+So basically, the layout is your actual page. This template has a very simple but customizable layout built-in. You can change it on the `_layouts\default.html` directory.
