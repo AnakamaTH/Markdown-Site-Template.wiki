@@ -24,3 +24,6 @@ Layouts are templates that wrap around your content. They allow you to have the 
 [_Source: Jekyll_](https://jekyllrb.com/docs/layouts/)
 
 So basically, the layout is your actual page. This template has a very simple but customizable layout built-in. You can change it on the `_layouts\default.html` directory.
+
+## Using this for Blogs
+The site-type in the metadata of the default layout is already set to article. But if you wanna use this template for your blog, be sure to set your layout to "blog".
