@@ -1,1 +1,1 @@
-&down; Anakama 2026
+© Anakama 2026
