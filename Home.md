@@ -15,7 +15,6 @@ copyright: "CC0 1.0 Universal"
 ---
 Your text goes here.
 ```
-***
 ### Permalink
 "A permalink or permanent link is the address (URL) of a web page." so basically, if you want your site to be at `yoursite.com/page` then your permalink shold be `page.html`
 
