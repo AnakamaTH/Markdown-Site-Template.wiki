@@ -16,11 +16,14 @@ copyright: "CC0 1.0 Universal"
 Your text goes here.
 ```
 ### Permalink
-"A permalink or permanent link is the address (URL) of a web page." so basically, if you want your site to be at `yoursite.com/page` then your permalink shold be `page.html`
+"A permalink or permanent link is the address (URL) of a web page." so basically, if you want your site to be at `yoursite.com/page`, then your permalink shold be `page.html`
 
 ## Layout
 Layouts are templates that wrap around your content. They allow you to have the source code for your template in one place so you don’t have to repeat things like your navigation and footer on every page.
-[_Source: Jekyll_](https://jekyllrb.com/docs/layouts/)
+> \[!NOTE]
+>
+> [_Source: Jekyll_](https://jekyllrb.com/docs/layouts/)
+>
 
 So basically, the layout is your actual page. This template has a very simple but customizable layout built-in. You can change it on the `_layouts\default.html` directory.
 
