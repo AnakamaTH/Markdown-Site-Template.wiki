@@ -29,4 +29,4 @@ So basically, the layout is your actual page. This template has a very simple bu
 
 ## Using this for Blogs
 The site-type in the metadata of the default layout is already set to article. 
-But if you wanna use this template for your blog, create pages in the `_posts` folder with the date at the start of the file name. (Example: 2026-2-18-test.md`. Also make sure to set your layout to "blog".
+But if you wanna use this template for your blog, create pages in the `_posts` folder with the date at the start of the file name. (Example: 2026-2-18-test.md). Also make sure to set your layout to "blog".
