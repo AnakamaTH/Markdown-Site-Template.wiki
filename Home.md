@@ -27,6 +27,6 @@ Layouts are templates that wrap around your content. They allow you to have the 
 
 So basically, the layout is your actual page. This template has a very simple but customizable layout built-in. You can change it on the `_layouts\default.html` directory.
 
-## Using this for Blogs
+## Using it for your Blog
 The site-type in the metadata of the default layout is already set to article. 
 But if you wanna use this template for your blog, create pages in the `_posts` folder with the date at the start of the file name. (Example: 2026-2-18-test.md). Also make sure to set your layout to "blog".
